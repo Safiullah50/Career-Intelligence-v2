@@ -1,0 +1,39 @@
+# Hand-curated REAL job links (Austin / relevant) to mix into live extract.
+# These prove Apply links work while free remote APIs have limited analytics volume.
+
+jobs:
+  - title: "Data Scientist"
+    company: "Sustainment"
+    location: "Austin, TX"
+    is_remote: 0
+    url: "https://job-boards.greenhouse.io/sustainment/jobs/4688015006"
+    description: "Manufacturing supply-chain data science in Austin. Python, SQL, dashboards, analytics on messy real-world manufacturing data."
+    source: "manual_seed"
+    external_id: "greenhouse-sustainment-4688015006"
+
+  - title: "Business Systems Analyst I"
+    company: "CesiumAstro"
+    location: "Austin, TX"
+    is_remote: 0
+    url: "https://jobs.lever.co/CesiumAstro/b1eecff5-dc8a-4b08-b93c-b4475a3e50ae"
+    description: "Business systems analyst supporting manufacturing processes, NPI, supply chain, ERP/PLM for aerospace hardware manufacturing in Austin."
+    source: "manual_seed"
+    external_id: "lever-cesium-b1eecff5"
+
+  - title: "Industrial Engineer"
+    company: "Saronic"
+    location: "Austin, TX"
+    is_remote: 0
+    url: "https://jobs.lever.co/saronic/e7fc119b-e6ff-4124-97fd-329ff4bb52e8"
+    description: "Industrial engineering with production data analytics, KPIs, lean/Six Sigma, process improvement for manufacturing operations in Austin."
+    source: "manual_seed"
+    external_id: "lever-saronic-e7fc119b"
+
+  - title: "Manufacturing Engineer"
+    company: "Allen Control Systems"
+    location: "Austin, TX"
+    is_remote: 0
+    url: "https://job-boards.greenhouse.io/allencontrolsystems/jobs/4955277008"
+    description: "Manufacturing engineer role with OEE, throughput, scrap KPIs, Gauge R&R, SPC, root cause analysis. More engineer than analyst — included for link testing / stretch."
+    source: "manual_seed"
+    external_id: "greenhouse-acs-4955277008"

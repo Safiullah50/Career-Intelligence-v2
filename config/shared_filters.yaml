@@ -1,0 +1,56 @@
+# Shared location + ignore rules (used by BOTH tracks later)
+
+# Greater Austin metro ONLY (used by Page 5 "out of Austin" logic)
+# Remote is intentionally NOT in this list — Page 5 shows remote as out-of-Austin.
+locations_austin_metro:
+  - austin
+  - round rock
+  - pflugerville
+  - hutto
+  - georgetown
+  - leander
+  - cedar park
+  - taylor
+
+# Locations allowed for primary apply shortlists (Pages 1–2 later scoring)
+locations_allow:
+  - austin
+  - round rock
+  - pflugerville
+  - hutto
+  - georgetown
+  - leander
+  - cedar park
+  - taylor
+  - remote
+  - work from home
+  - wfh
+
+# If title contains any of these → reject for both pages
+ignore_title_keywords:
+  - technician
+  - maintenance
+  - field service
+  - field service engineer
+  - power systems
+  - nurse
+  - physician
+  - clinical
+  - radiology
+  - medical lab
+  - software engineer
+  - full stack
+  - backend engineer
+  - frontend engineer
+
+# Soft penalties (scored later)
+seniority_penalty_keywords:
+  - senior
+  - staff
+  - principal
+  - director
+  - manager
+  - 7+ years
+  - 8+ years
+  - 10+ years
+  - ten years

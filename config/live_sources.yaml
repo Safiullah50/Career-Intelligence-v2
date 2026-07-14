@@ -1,0 +1,131 @@
+# Live job extract sources — Career Intelligence v2
+# Sample vs live are separate folders. This file configures LIVE only.
+
+attribution_note: "Sources may include Remotive, RemoteOK, The Muse, Greenhouse, Lever, Adzuna, manual seeds."
+
+# --- Remote-friendly free APIs ---
+remotive:
+  enabled: true
+  base_url: "https://remotive.com/api/remote-jobs"
+  categories:
+    - data
+    - operations
+  search_terms: []
+  limit_per_category: 50
+
+remoteok:
+  enabled: true
+  base_url: "https://remoteok.com/api"
+  user_agent: "Career-Intelligence-v2/1.0 (personal learning project)"
+
+# --- Austin-focused free APIs ---
+themuse:
+  enabled: true
+  base_url: "https://www.themuse.com/api/public/jobs"
+  location: "Austin, TX"
+  categories:
+    - "Data and Analytics"
+    - "Computer and IT"
+  max_pages_per_category: 3   # 20 jobs/page → up to 60 per category
+
+lever_companies:
+  enabled: true
+  # Public Lever posting boards (skip quietly if empty/404)
+  companies:
+    - CesiumAstro
+    - saronic
+
+greenhouse_boards:
+  enabled: true
+  boards:
+    - sustainment
+    - allencontrolsystems
+
+# --- Optional (best Austin volume): free Adzuna key ---
+# Sign up: https://developer.adzuna.com/
+# Then set environment variables OR fill config/adzuna_secrets.yaml (gitignored pattern)
+adzuna:
+  enabled: true
+  country: us
+  where: "Austin, TX"
+  results_per_page: 50
+  max_pages: 2
+  what_queries:
+    - "data analyst"
+    - "business intelligence"
+    - "power bi"
+    - "manufacturing analyst"
+    - "operations analyst"
+    - "quality analyst"
+    - "mes"
+    - "sql analyst"
+
+manual_seed: true
+
+# Soft keyword gate for EXTRACT
+keep_if_title_has_any:
+  - data analyst
+  - business intelligence
+  - bi analyst
+  - bi developer
+  - power bi
+  - tableau
+  - reporting analyst
+  - operations analyst
+  - quality analyst
+  - manufacturing analyst
+  - manufacturing data
+  - analytics analyst
+  - mes analyst
+  - insights analyst
+  - dashboard
+  - data analytics
+  - business analyst
+  - analyst
+  - data scientist
+  - business systems analyst
+  - industrial engineer
+  - manufacturing engineer
+  - data analytics
+  - analytics
+  - data engineer
+  - analytics engineer
+  - business systems
+  - sql developer
+  - research analyst
+  - financial analyst
+  - product analyst
+  - marketing analyst
+  - consultant
+
+keep_if_description_has_all_groups:
+  - [sql, power bi]
+  - [sql, tableau]
+  - [manufacturing, sql]
+  - [mes, analytics]
+  - [sql, dashboard]
+
+drop_if_title_has_any:
+  - technician
+  - maintenance
+  - field service
+  - nurse
+  - physician
+  - software engineer
+  - full stack
+  - frontend
+  - backend engineer
+  - devops
+  - cybersecurity
+  - account payable
+  - sales assistant
+  - sales contractor
+  - freelance writer
+  - communications manager
+  - success coach
+  - tech lead
+  - account partner
+  - solution architect
+  - workforce planner
+  # keep "director" out of drop list so some analytics director roles can pass soft filter;
+  # TRANSFORM will down-rank senior later

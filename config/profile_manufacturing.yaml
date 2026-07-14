@@ -1,0 +1,49 @@
+# Track A — Manufacturing Analytics (Streamlit Page 1)
+
+track_name: manufacturing
+page_label: "Page 1 — Manufacturing Matches"
+
+target_titles:
+  - manufacturing data analyst
+  - manufacturing systems analyst
+  - manufacturing intelligence
+  - process analytics
+  - operations analyst
+  - quality data analyst
+  - mes analyst
+  - erp analyst
+  - digital manufacturing
+  - smart factory
+  - yield analyst
+  - business systems analyst
+
+skills_keywords:
+  - sql
+  - python
+  - power bi
+  - tableau
+  - grafana
+  - manufacturing
+  - mes
+  - mom
+  - erp
+  - sap
+  - oee
+  - yield
+  - fpy
+  - downtime
+  - scrap
+  - throughput
+  - kpi
+  - spc
+  - root cause
+  - process improvement
+  - quality
+  - analytics
+
+company_tiers:
+  1: [samsung, applied materials, lam research, asml, kla, tokyo electron, amd, nxp, texas instruments, micron, infineon, intel]
+  2: [tesla, rivian, lucid, ford, gm, panasonic, lg energy, samsung sdi]
+  3: [abbott, medtronic, johnson & johnson, bd, stryker, boston scientific, edwards, ge healthcare, siemens healthineers, philips]
+  4: [accenture, siemens, rockwell, schneider, abb, emerson, honeywell]
+  5: [apple, flex, dell, jabil, cisco, oracle, sap]

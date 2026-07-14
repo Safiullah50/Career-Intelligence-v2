@@ -1,0 +1,27 @@
+# Secrets — never commit real API keys
+adzuna_secrets.yaml
+config/adzuna_secrets.yaml
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env/
+
+# Streamlit local config
+.streamlit/
+
+# Generated / personal data (keep sample only)
+data/live/
+data/processed/
+
+# Editor / OS junk
+.DS_Store
+Thumbs.db
+*.code-workspace
+.idea/
+.vscode/

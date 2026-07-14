@@ -1,0 +1,48 @@
+# Track B — Generic Corporate BI (Streamlit Page 2)
+
+track_name: corporate_bi
+page_label: "Page 2 — Corporate BI Matches"
+
+target_titles:
+  - data analyst
+  - business intelligence analyst
+  - bi analyst
+  - bi developer
+  - reporting analyst
+  - analytics analyst
+  - power bi
+  - business analyst
+
+skills_keywords:
+  - sql
+  - python
+  - power bi
+  - power query
+  - dax
+  - tableau
+  - excel
+  - dashboard
+  - data visualization
+  - kpi
+  - reporting
+  - etl
+  - stakeholder
+  - data model
+  - analytics
+  - business intelligence
+
+# Corporate BI is less tied to manufacturing tiers;
+# still give a small boost if known companies appear.
+company_boost_keywords:
+  - dell
+  - accenture
+  - oracle
+  - sap
+  - apple
+  - indeed
+  - google
+  - microsoft
+  - amazon
+  - ibm
+  - cognizant
+  - infosys
